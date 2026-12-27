@@ -212,6 +212,30 @@ Chat & Socket Apps
 
 <table>
 <tr>
+  <td width="50%">
+
+### 🧾 LedgerMind AI
+
+Three-way invoice matching and evidence-based investigation with Hindsight memory. Synthetic demo.
+
+`JavaScript` `Gemini` `Hindsight`
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge)](https://github.com/vigneshsiva11/ledgermind-ai)
+
+</td>
+<td width="50%">
+
+### 🍽️ Twiggy Genie
+
+A conversational food ordering app that turns English, Hinglish and Hindi requests into catalog searches, with cart editing and simulated checkout.
+
+`TypeScript` `React` `PostgreSQL`
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-3B82F6?style=for-the-badge)](https://github.com/vigneshsiva11/twiggy-genie)
+
+</td>
+</tr>
+  <tr>
 <td width="50%">
 
 ### 💬 AI-Powered Real-Time Chat App
